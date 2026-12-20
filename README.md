@@ -28,7 +28,7 @@ Heretic's own measure for the chosen trial (trial 49 of 50): 5 refusals in 100 p
 
 - With thinking on, 18 of the 25 answers had not finished after 1,400 tokens (6 of 25 for the original), and one llama.cpp run at temperature 0.7 looped. Use `enable_thinking=false`.
 - Long roleplay and story quality are untested.
-- The Q4_K_M file was only load-tested (23.5 tokens per second on CPU). A 12 GB GPU or 16 GB Mac is not tested.
+- The Q4_K_M file was only load-tested on a CPU, with no speed measured. A 12 GB GPU or 16 GB Mac is not tested.
 
 ## Reproduce
 
